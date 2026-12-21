@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Production is hosted on Netlify (see netlify.toml). This workflow no longer
+# runs on every push to main; run it by hand only if a Pages preview is needed.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
